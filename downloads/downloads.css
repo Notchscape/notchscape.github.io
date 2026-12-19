@@ -1,0 +1,38 @@
+.downloads { max-width: 870px; }
+.mac { display: grid; grid-template-columns: 168px 1fr; gap: 38px; padding-block: clamp(50px, 8vh, 90px); }
+.mac img { width: 100%; height: auto; margin-top: -4px; }
+.downloads h1, .downloads h2 { font-weight: 650; line-height: 1.08; text-wrap: balance; }
+.downloads h1 { margin: 0; font-size: clamp(38px, 5vw, 54px); letter-spacing: -.055em; }
+.downloads h2 { margin: 0; font-size: clamp(23px, 3vw, 28px); letter-spacing: -.035em; }
+.downloads p { margin: 12px 0 0; max-width: 60ch; text-wrap: pretty; }
+.requirements, .windows p, .notice { color: var(--muted); }
+.requirements { font-size: 17px; }
+.mac .actions { align-items: center; gap: 12px 24px; margin: 26px 0; }
+.notes { display: inline-flex; min-height: 44px; align-items: center; font-weight: 550; }
+.mac .button { gap: 10px; min-height: 48px; padding-inline: 23px; }
+.mac .notice { font-size: 14px; max-width: 67ch; }
+.windows { display: flex; justify-content: space-between; align-items: center; gap: 44px; padding-block: 40px 54px; border-top: 1px solid var(--line); }
+.windows .button { flex: none; }
+.windows p { max-width: 58ch; }
+.foot-links { flex-wrap: wrap; gap: 4px 20px; }
+.foot a, .topbar a { display: inline-flex; align-items: center; min-height: 44px; }
+.foot { padding-block: 16px 24px; }
+@media (prefers-color-scheme: dark) {
+  .requirements, .windows p, .notice { color: var(--dark-muted); }
+  .mac .notes { color: #c7b9ff; }
+  .mac .button.primary { background: #6748ce; border-color: #8265ed; }
+  .windows { border-color: var(--dark-line); }
+  :focus-visible { outline-color: #c7b9ff; }
+}
+@media (max-width: 760px) {
+  .mac { grid-template-columns: 1fr; gap: 18px; padding-block: 34px 40px; }
+  .mac img { width: 108px; margin: 0 0 0 -7px; }
+  .windows { flex-direction: column; align-items: start; gap: 20px; padding-block: 32px 38px; }
+  .mac .actions { margin: 20px 0; }
+  .foot { gap: 0 22px; }
+}
+@media (max-width: 410px) {
+  .mac .actions { flex-direction: column; align-items: start; gap: 4px; }
+  .downloads .button { width: 100%; }
+  .topbar .brand { gap: 6px; }
+}

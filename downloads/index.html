@@ -1,6 +1,53 @@
-<!doctype html><html lang="en"><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Notchscape downloads</title><link rel="stylesheet" href="../style.css">
-<header class="shell topbar"><a class="brand" href="../">Notchscape</a></header>
-<main class="shell section"><h1>Downloads</h1><p id="availability">This local preview does not serve release files. The branded download and support links will be added after the distribution identity and update migration are verified.</p>
-<p><a href="../LICENSE">License</a> · <a href="../source-notices.txt">Source notices</a></p></main></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Download Notchscape for Apple silicon Macs and the optional Computer Connect companion for Windows.">
+  <title>Downloads — Notchscape</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="downloads.css">
+</head>
+<body>
+  <header class="shell topbar">
+    <a class="brand" href="https://notchscape.github.io/" aria-label="Notchscape home"><span class="mark" aria-hidden="true"></span>Notchscape</a>
+    <nav aria-label="Main"><a href="https://notchscape.github.io/#demo">Watch the demo</a></nav>
+  </header>
+  <main class="shell downloads">
+    <section class="mac" aria-labelledby="mac-title">
+      <img src="notchscape.png" width="168" height="168" alt="">
+      <div>
+        <h1 id="mac-title">Notchscape for Mac</h1>
+        <p class="requirements">Version 2.9.16 for Apple silicon Macs running macOS 15 or later.</p>
+        <div class="actions">
+          <a class="button primary" href="https://github.com/Notchscape/Notchscape-app/releases/download/v2.9.16/Notchscape.dmg">
+            <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>
+            Download for Mac
+          </a>
+          <a class="notes" href="https://github.com/Notchscape/Notchscape-app/releases/tag/v2.9.16">Release notes</a>
+        </div>
+        <p class="instructions">Open the disk image and drag Notchscape to Applications. Open it from there to get started. You can skip sign-in.</p>
+        <p class="notice">The app is signed with an Apple Development certificate. It hasn’t been notarized, so macOS may block the first launch.</p>
+      </div>
+    </section>
+    <section class="windows" aria-labelledby="windows-title">
+      <div>
+        <h2 id="windows-title">Computer Connect for Windows</h2>
+        <p>Use one mouse and keyboard across your Mac and PC. Open the companion on your PC, then enter its address and pairing code in Computer Connect on your Mac.</p>
+      </div>
+      <a class="button" href="https://github.com/Notchscape/Notchscape-app/releases/download/v2.9.16/Notchscape-Computer-Connect-Windows-x64.exe">Download for Windows x64</a>
+    </section>
+  </main>
+  <footer class="shell foot" id="availability">
+    <div class="foot-links">
+      <a href="https://github.com/Notchscape/Notchscape-app/tree/v2.9.16">Source code</a>
+      <a href="https://notchscape.github.io/LICENSE">License</a>
+      <a href="https://notchscape.github.io/source-notices.txt">Notices</a>
+    </div>
+    <div class="foot-links">
+      <a href="https://notchscape.github.io/privacy/">Privacy</a>
+      <a href="https://notchscape.github.io/terms/">Terms</a>
+    </div>
+  </footer>
+</body>
+</html>
