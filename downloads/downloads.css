@@ -19,10 +19,7 @@
 .foot { padding-block: 16px 24px; }
 @media (prefers-color-scheme: dark) {
   .requirements, .windows p, .notice { color: var(--dark-muted); }
-  .mac .notes { color: #c7b9ff; }
-  .mac .button.primary { background: #6748ce; border-color: #8265ed; }
   .windows { border-color: var(--dark-line); }
-  :focus-visible { outline-color: #c7b9ff; }
 }
 @media (max-width: 760px) {
   .mac { grid-template-columns: 1fr; gap: 18px; padding-block: 34px 40px; }
