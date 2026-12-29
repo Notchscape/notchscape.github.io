@@ -23,7 +23,7 @@
 }
 @media (max-width: 760px) {
   .mac { grid-template-columns: 1fr; gap: 18px; padding-block: 34px 40px; }
-  .mac img { width: 108px; margin: 0 0 0 -7px; }
+  .mac img { width: 96px; margin: 0 0 0 -7px; }
   .windows { flex-direction: column; align-items: start; gap: 20px; padding-block: 32px 38px; }
   .mac .actions { margin: 20px 0; }
   .foot { gap: 0 22px; }
